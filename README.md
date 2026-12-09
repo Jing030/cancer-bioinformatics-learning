@@ -1,2 +1,25 @@
-# cancer-bioinformatics-learning
-Beginner-friendly code and notes for learning cancer bioinformatics.
+# Cancer Bioinformatics Learning
+
+这是一个用于记录肿瘤生物信息学自学过程的仓库，
+包含入门代码、学习笔记和练习案例，希望也能帮助其他初学者。
+
+## 学习内容
+
+- R 和 Python 基础
+- 肿瘤相关公共数据库的使用
+- 差异表达分析
+- 数据可视化
+- GO/KEGG 富集分析
+
+## 使用说明
+
+每个分析文件夹会尽量说明：
+- 分析目的
+- 数据来源
+- 所需软件和 R/Python 包
+- 代码运行步骤
+
+## 说明
+
+本仓库主要用于学习交流。代码和结果可能存在不足，
+欢迎通过 Issues 提出问题或建议。
